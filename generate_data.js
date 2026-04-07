@@ -7,7 +7,7 @@ const years = [2021, 2022, 2023, 2024, 2025, 2026, 2027, 2028, 2029, 2030, 2031,
 // Geographies with their region grouping
 const regions = {
   "North America": ["U.S.", "Canada"],
-  "Europe": ["U.K.", "Germany", "Italy", "France", "Spain", "Russia", "Rest of Europe"],
+  "Europe": ["U.K.", "Germany", "Italy", "France", "Spain", "Russia", "Poland", "Rest of Europe"],
   "Asia Pacific": ["China", "India", "Japan", "South Korea", "ASEAN", "Australia", "Rest of Asia Pacific"],
   "Latin America": ["Brazil", "Argentina", "Mexico", "Rest of Latin America"],
   "Middle East & Africa": ["GCC", "South Africa", "Rest of Middle East & Africa"]
@@ -69,7 +69,7 @@ const regionBaseValues = {
 // Country share within region (must sum to ~1.0)
 const countryShares = {
   "North America": { "U.S.": 0.82, "Canada": 0.18 },
-  "Europe": { "U.K.": 0.18, "Germany": 0.22, "Italy": 0.12, "France": 0.16, "Spain": 0.10, "Russia": 0.08, "Rest of Europe": 0.14 },
+  "Europe": { "U.K.": 0.18, "Germany": 0.22, "Italy": 0.12, "France": 0.16, "Spain": 0.10, "Russia": 0.08, "Poland": 0.06, "Rest of Europe": 0.08 },
   "Asia Pacific": { "China": 0.28, "India": 0.12, "Japan": 0.25, "South Korea": 0.12, "ASEAN": 0.10, "Australia": 0.07, "Rest of Asia Pacific": 0.06 },
   "Latin America": { "Brazil": 0.45, "Argentina": 0.15, "Mexico": 0.25, "Rest of Latin America": 0.15 },
   "Middle East & Africa": { "GCC": 0.45, "South Africa": 0.25, "Rest of Middle East & Africa": 0.30 }
