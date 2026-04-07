@@ -15,29 +15,44 @@ const regions = {
 
 // New segment definitions with market share splits (proportions within each segment type)
 const segmentTypes = {
-  "By Type": {
-    "Sub-Normothermic Perfusion (20–34°C)": 0.55,
-    "Warm or Normothermic Perfusion (35–37°C)": 0.45
+  "By Supplement Type": {
+    "Gut Health Supplements": 0.14,
+    "Hoof Health Supplements": 0.10,
+    "Joint & Bone Health Supplements": 0.15,
+    "Muscle Health & Recovery Supplements": 0.10,
+    "Energy Supplements": 0.09,
+    "Post-Operative & Rehabilitation Supplements": 0.06,
+    "Reproductive & Fertility Supplements": 0.07,
+    "Respiratory & Immune Support Supplements": 0.09,
+    "Skin Supplements": 0.06,
+    "Weight Gain Supplements": 0.06,
+    "Others (Metabolic, Liver & Detox Support Supplements, & Others)": 0.08
   },
-  "By Organ Type": {
-    "Liver": 0.35,
-    "Heart": 0.22,
-    "Lung": 0.18,
-    "Kidney": 0.15,
-    "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": 0.10
+  "By Horse Type": {
+    "Racehorse/Riding Horse/Performance Horse/Box Rest Horses": 0.45,
+    "Stallion & Broodmare": 0.20,
+    "Older horse": 0.20,
+    "Youngstock & Foal Horses": 0.15
   },
-  "Application / Use Case": {
-    "Organ Preservation": 0.30,
-    "Viability Assessment": 0.25,
-    "Physiologic Transport": 0.20,
-    "Reconditioning Marginal Organs": 0.15,
-    "Others (Research Use / Protocol development)": 0.10
+  "By Formulation": {
+    "Powder": 0.30,
+    "Liquid": 0.18,
+    "Tablets and Capsule": 0.16,
+    "Topical Gels": 0.10,
+    "Pellets and Granules": 0.18,
+    "Others (Paste / Syringe & Others)": 0.08
   },
-  "By End User": {
-    "Hospitals & Clinics": 0.40,
-    "Specialty Clinic/Centers": 0.25,
-    "Transplant Centers": 0.25,
-    "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": 0.10
+  "By Distribution Channel": {
+    "E-Commerce": 0.30,
+    "Veterinary Clinics & Hospitals": 0.32,
+    "Retail Pharmacies": 0.22,
+    "Others (Animal Specialty Stores & Others)": 0.16
+  },
+  "By Consumer Type": {
+    "Professional Equestrians/ Amateur": 0.40,
+    "Breeders": 0.25,
+    "Veterinarians": 0.22,
+    "Others Care Providers": 0.13
   }
 };
 
@@ -71,29 +86,44 @@ const regionGrowthRates = {
 
 // Segment-specific growth multipliers (relative to regional base CAGR)
 const segmentGrowthMultipliers = {
-  "By Type": {
-    "Sub-Normothermic Perfusion (20–34°C)": 0.95,
-    "Warm or Normothermic Perfusion (35–37°C)": 1.07
+  "By Supplement Type": {
+    "Gut Health Supplements": 1.10,
+    "Hoof Health Supplements": 1.00,
+    "Joint & Bone Health Supplements": 1.08,
+    "Muscle Health & Recovery Supplements": 1.05,
+    "Energy Supplements": 1.02,
+    "Post-Operative & Rehabilitation Supplements": 1.12,
+    "Reproductive & Fertility Supplements": 0.98,
+    "Respiratory & Immune Support Supplements": 1.06,
+    "Skin Supplements": 0.95,
+    "Weight Gain Supplements": 0.97,
+    "Others (Metabolic, Liver & Detox Support Supplements, & Others)": 1.04
   },
-  "By Organ Type": {
-    "Liver": 1.08,
-    "Heart": 1.05,
-    "Lung": 1.12,
-    "Kidney": 0.95,
-    "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": 1.20
+  "By Horse Type": {
+    "Racehorse/Riding Horse/Performance Horse/Box Rest Horses": 1.08,
+    "Stallion & Broodmare": 0.98,
+    "Older horse": 1.05,
+    "Youngstock & Foal Horses": 1.02
   },
-  "Application / Use Case": {
-    "Organ Preservation": 0.92,
-    "Viability Assessment": 1.15,
-    "Physiologic Transport": 1.05,
-    "Reconditioning Marginal Organs": 1.18,
-    "Others (Research Use / Protocol development)": 1.10
+  "By Formulation": {
+    "Powder": 1.00,
+    "Liquid": 1.05,
+    "Tablets and Capsule": 1.08,
+    "Topical Gels": 0.95,
+    "Pellets and Granules": 1.06,
+    "Others (Paste / Syringe & Others)": 0.98
   },
-  "By End User": {
-    "Hospitals & Clinics": 0.98,
-    "Specialty Clinic/Centers": 1.10,
-    "Transplant Centers": 1.08,
-    "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": 1.05
+  "By Distribution Channel": {
+    "E-Commerce": 1.18,
+    "Veterinary Clinics & Hospitals": 1.02,
+    "Retail Pharmacies": 0.96,
+    "Others (Animal Specialty Stores & Others)": 1.00
+  },
+  "By Consumer Type": {
+    "Professional Equestrians/ Amateur": 1.05,
+    "Breeders": 0.98,
+    "Veterinarians": 1.06,
+    "Others Care Providers": 1.00
   }
 };
 

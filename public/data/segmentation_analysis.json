@@ -1,28 +1,43 @@
 {
   "Global": {
-    "By Type": {
-      "Sub-Normothermic Perfusion (20–34°C)": {},
-      "Warm or Normothermic Perfusion (35–37°C)": {}
+    "By Supplement Type": {
+      "Gut Health Supplements": {},
+      "Hoof Health Supplements": {},
+      "Joint & Bone Health Supplements": {},
+      "Muscle Health & Recovery Supplements": {},
+      "Energy Supplements": {},
+      "Post-Operative & Rehabilitation Supplements": {},
+      "Reproductive & Fertility Supplements": {},
+      "Respiratory & Immune Support Supplements": {},
+      "Skin Supplements": {},
+      "Weight Gain Supplements": {},
+      "Others (Metabolic, Liver & Detox Support Supplements, & Others)": {}
     },
-    "By Organ Type": {
-      "Liver": {},
-      "Heart": {},
-      "Lung": {},
-      "Kidney": {},
-      "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": {}
+    "By Horse Type": {
+      "Racehorse/Riding Horse/Performance Horse/Box Rest Horses": {},
+      "Stallion & Broodmare": {},
+      "Older horse": {},
+      "Youngstock & Foal Horses": {}
     },
-    "Application / Use Case": {
-      "Organ Preservation": {},
-      "Viability Assessment": {},
-      "Physiologic Transport": {},
-      "Reconditioning Marginal Organs": {},
-      "Others (Research Use / Protocol development)": {}
+    "By Formulation": {
+      "Powder": {},
+      "Liquid": {},
+      "Tablets and Capsule": {},
+      "Topical Gels": {},
+      "Pellets and Granules": {},
+      "Others (Paste / Syringe & Others)": {}
     },
-    "By End User": {
-      "Hospitals & Clinics": {},
-      "Specialty Clinic/Centers": {},
-      "Transplant Centers": {},
-      "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": {}
+    "By Distribution Channel": {
+      "E-Commerce": {},
+      "Veterinary Clinics & Hospitals": {},
+      "Retail Pharmacies": {},
+      "Others (Animal Specialty Stores & Others)": {}
+    },
+    "By Consumer Type": {
+      "Professional Equestrians/ Amateur": {},
+      "Breeders": {},
+      "Veterinarians": {},
+      "Others Care Providers": {}
     },
     "By Region": {
       "North America": {
